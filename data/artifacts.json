@@ -1,0 +1,186 @@
+{
+  "daedric": [
+    {
+      "name": "DAWNBREAKER",
+      "by": "Meridia",
+      "type": "Weapon",
+      "img": "../image/artifacts/dawnbreaker.webp"
+    },
+    {
+      "name": "MEHRUNES' RAZOR",
+      "by": "Mehrunes Dagon",
+      "type": "Weapon",
+      "img": "../image/artifacts/mehrunes_razor.webp"
+    },
+    {
+      "name": "MACE OF MOLAG BAL",
+      "by": "Molag Bal",
+      "type": "Weapon",
+      "img": "../image/artifacts/mace_of_molag_bal.webp"
+    },
+    {
+      "name": "EBONY BLADE",
+      "by": "Mephala",
+      "type": "Weapon",
+      "img": "../image/artifacts/ebony_blade.webp"
+    },
+    {
+      "name": "VOLENDRUNG",
+      "by": "Malacath",
+      "type": "Weapon",
+      "img": "../image/artifacts/volendrung.webp"
+    },
+    {
+      "name": "SANGUINE ROSE",
+      "by": "Sanguine",
+      "type": "Weapon",
+      "img": "../image/artifacts/sanguine_rose.webp"
+    },
+    {
+      "name": "WABBAJACK",
+      "by": "Sheogorath",
+      "type": "Weapon",
+      "img": "../image/artifacts/wabbajack.webp"
+    },
+    {
+      "name": "SKULL OF CORRUPTION",
+      "by": "Vaermina",
+      "type": "Weapon",
+      "img": "../image/artifacts/skull_of_corruption.webp"
+    },
+    {
+      "name": "EBONY MAIL",
+      "by": "Boethiah",
+      "type": "Armor",
+      "img": "../image/artifacts/ebony_mail.webp"
+    },
+    {
+      "name": "SPELLBREAKER",
+      "by": "Peryite",
+      "type": "Armor",
+      "img": "../image/artifacts/spellbreaker.webp"
+    },
+    {
+      "name": "CLAVICUS' MASQUE",
+      "by": "Clavicus Vile",
+      "type": "Armor",
+      "img": "../image/artifacts/clavicus_masque.webp"
+    },
+    {
+      "name": "SAVIOR'S HIDE",
+      "by": "Hircine",
+      "type": "Armor",
+      "img": "../image/artifacts/saviors_hide.webp"
+    },
+    {
+      "name": "AZURA'S STAR",
+      "by": "Azura",
+      "type": "Misc",
+      "img": "../image/artifacts/azuras_star.webp"
+    },
+    {
+      "name": "OGHMA INFINIUM",
+      "by": "Hermaeus Mora",
+      "type": "Misc",
+      "img": "../image/artifacts/oghma_infinium.webp"
+    },
+    {
+      "name": "RING OF NAMIRA",
+      "by": "Namira",
+      "type": "Misc",
+      "img": "../image/artifacts/ring_of_namira.webp"
+    },
+    {
+      "name": "RING OF HIRCINE",
+      "by": "Hircine",
+      "type": "Misc",
+      "img": "../image/artifacts/ring_of_hircine.webp"
+    }
+  ],
+  "priestMasks": [
+    {
+      "name": "KONAHRIK",
+      "by": "Bromjunaar Sanctuary",
+      "type": "Armor",
+      "img": "../image/artifacts/konahrik.webp"
+    },
+    {
+      "name": "MOROKEI",
+      "by": "Morokei",
+      "type": "Armor",
+      "img": "../image/artifacts/morokei.webp"
+    },
+    {
+      "name": "NAHKRIIN",
+      "by": "Nahkriin",
+      "type": "Armor",
+      "img": "../image/artifacts/nahkriin.webp"
+    },
+    {
+      "name": "KROSIS",
+      "by": "Krosis",
+      "type": "Armor",
+      "img": "../image/artifacts/krosis.webp"
+    },
+    {
+      "name": "RAHGOT",
+      "by": "Rahgot",
+      "type": "Armor",
+      "img": "../image/artifacts/rahgot.webp"
+    },
+    {
+      "name": "VOKUN",
+      "by": "Vokun",
+      "type": "Armor",
+      "img": "../image/artifacts/vokun.webp"
+    },
+    {
+      "name": "HEVNORAAK",
+      "by": "Hevnoraak",
+      "type": "Armor",
+      "img": "../image/artifacts/hevnoraak.webp"
+    },
+    {
+      "name": "OTAR",
+      "by": "Otar the Mad",
+      "type": "Armor",
+      "img": "../image/artifacts/otar.webp"
+    },
+    {
+      "name": "VOLSUNG",
+      "by": "Volsung",
+      "type": "Armor",
+      "img": "../image/artifacts/volsung.webp"
+    },
+    {
+      "name": "WOODEN MASK",
+      "by": "Labyrinthian",
+      "type": "Armor",
+      "img": "../image/artifacts/wooden_mask.webp"
+    },
+    {
+      "name": "MIRAAK",
+      "by": "Miraak",
+      "type": "Armor",
+      "img": "../image/artifacts/miraak.webp"
+    },
+    {
+      "name": "AHZIDAL",
+      "by": "Ahzidal",
+      "type": "Armor",
+      "img": "../image/artifacts/ahzidal.webp"
+    },
+    {
+      "name": "DUKAAN",
+      "by": "Dukaan",
+      "type": "Armor",
+      "img": "../image/artifacts/dukaan.webp"
+    },
+    {
+      "name": "ZAHKRIISOS",
+      "by": "Zahkriisos",
+      "type": "Armor",
+      "img": "../image/artifacts/zahkriisos.webp"
+    }
+  ]
+}

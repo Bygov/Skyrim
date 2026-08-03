@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>locations</title>
+    <link rel="stylesheet" href="../css/locations.css">
+    <link rel="stylesheet" href="../css/core.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="wrapper">
+        <div class="header">
+            <div class="container">
+                <div class="header__inner">
+                    <a href="../index.html" class="logo"></a>
+                    <ul class="header__menu">
+                        <li class="header__item"><a href="locations.html" class="header__link header__link--active">LOCATIONS</a></li>
+                        <li class="header__item"><a href="artifacts.html" class="header__link">ARTIFACTS</a></li>
+                        <li class="header__item"><a href="events.html" class="header__link">EVENTS</a></li>
+                        <li class="header__item"><a href="races.html" class="header__link">RACES</a></li>
+                        <li class="header__item"><a href="et-ada.html" class="header__link">ET'ADA</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="main">
+            <div class="container">
+                <div class="main__inner">
+                    <div class="map-wrapper">
+                        <img src="../image/skyrim-map.webp" alt="Skyrim Map" class="map-img">
+                        <button class="crest-btn" style="top: 14.9%; left: 32.5%;" data-location="solitude">
+                            <img src="../image/city/solitude.svg" alt="Solitude">
+                        </button>
+                        <button class="crest-btn" style="top: 15.5%; left: 57.5%;" data-location="dawnstar">
+                            <img src="../image/city/dawnstar.svg" alt="Dawnstar">
+                        </button>
+                        <button class="crest-btn" style="top: 17.5%; left: 76.8%;" data-location="winterhold">
+                            <img src="../image/city/winterhold.svg" alt="Winterhold">
+                        </button>
+                        <button class="crest-btn" style="top: 38%; left: 81.2%;" data-location="windhelm">
+                            <img src="../image/city/windhelm.svg" alt="Windhelm">
+                        </button>
+                        <button class="crest-btn" style="top: 30%; left: 40.1%;" data-location="morthal">
+                            <img src="../image/city/morthal.svg" alt="Morthal">
+                        </button>
+                        <button class="crest-btn" style="top: 52.2%; left: 55.2%;" data-location="whiterun">
+                            <img src="../image/city/whiterun.svg" alt="Whiterun">
+                        </button>
+                        <button class="crest-btn" style="top: 50%; left: 6.4%;" data-location="markarth">
+                            <img src="../image/city/markarth.svg" alt="Markarth">
+                        </button>
+                        <button class="crest-btn" style="top: 81.7%; left: 42.1%;" data-location="falkreath">
+                            <img src="../image/city/falkreath.svg" alt="Falkreath">
+                        </button>
+                        <button class="crest-btn" style="top: 84.2%; left: 93.1%;" data-location="riften">
+                            <img src="../image/city/riften.svg" alt="Riften">
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer">
+            <div class="container">
+                <div class="footer__inner">
+                    <div class="footer__brand">
+                        <div class="footer__logo"></div>
+                        <p class="footer__author">Designed by Nasirov Arlen</p>
+                        <div class="footer__socials">
+                            <a href="#" class="footer__instagram"></a>
+                            <a href="#" class="footer__telegram"></a>
+                            <a href="#" class="footer__github"></a>
+                            <a href="#" class="footer__linkedin"></a>
+                        </div>
+                    </div>
+                    <div class="footer__nav">
+                        <ul class="footer__list">
+                            <li><a href="races.html" class="footer__link">races</a></li>
+                            <li><a href="et-ada.html" class="footer__link">et’ada</a></li>
+                        </ul>
+                        <ul class="footer__list">
+                            <li><a href="locations.html" class="footer__link">locations</a></li>
+                            <li><a href="artifacts.html" class="footer__link">artifacts</a></li>
+                            <li><a href="events.html" class="footer__link">events</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="modal" id="locationModal">
+            <div class="modal__overlay" id="modalOverlay"></div>
+            <div class="modal__content">
+                <button class="modal__close" id="modalClose">&times;</button>
+                <div class="modal__img-wrapper">
+                    <img src="" alt="" id="modalImg" class="modal__img">
+                </div>
+                <div class="modal__info" id="modalInfo">
+                    <p id="modalText" class="modal__text"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="../js/locations.js"></script>
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skyrim</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/core.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="wrapper">
+        <div class="header">
+            <div class="container">
+                <div class="header__inner">
+                    <a href="index.html" class="logo"></a>
+                    <ul class="header__menu">
+                        <li class="header__item"><a href="pages/locations.html" class="header__link">LOCATIONS</a></li>
+                        <li class="header__item"><a href="pages/artifacts.html" class="header__link">ARTIFACTS</a></li>
+                        <li class="header__item"><a href="pages/events.html" class="header__link">EVENTS</a></li>
+                        <li class="header__item"><a href="pages/races.html" class="header__link">RACES</a></li>
+                        <li class="header__item"><a href="pages/et-ada.html" class="header__link">ET'ADA</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="hero">
+            <div class="container">
+                <div class="hero__inner"></div>
+            </div>
+        </div>
+        <div class="characters">
+            <div class="character__background" id="sliderBg"></div>
+            <div class="container">
+                <div class="characters__inner">
+                    <button class="slider-btn slider-btn--prev" id="prevBtn" aria-label="Previous"></button>
+                    <div class="character__card">
+                        <div class="character__img-wrapper">
+                            <img src="" alt="" class="character__img" id="sliderImg">
+                        </div>
+                        <div class="character__info">
+                            <h2 class="character__title" id="sliderTitle"></h2>
+                            <p class="character__text" id="sliderText"></p>
+                        </div>
+                    </div>
+                    <button class="slider-btn slider-btn--next" id="nextBtn" aria-label="Next"></button>
+                </div>
+            </div>
+        </div>
+        <div class="footer">
+            <div class="container">
+                <div class="footer__inner">
+                    <div class="footer__brand">
+                        <div class="footer__logo"></div>
+                            <p class="footer__author">Designed by Nasirov Arlen</p>
+                        <div class="footer__socials">
+                            <a href="#" class="footer__instagram"></a>
+                            <a href="#" class="footer__telegram"></a>
+                            <a href="#" class="footer__github"></a>
+                            <a href="#" class="footer__linkedin"></a>
+                        </div>
+                    </div>
+                    <div class="footer__nav">
+                        <ul class="footer__list">
+                            <li><a href="pages/races.html" class="footer__link">races</a></li>
+                            <li><a href="pages/et-ada.html" class="footer__link">et’ada</a></li>
+                        </ul>
+                        <ul class="footer__list">
+                            <li><a href="pages/locations.html" class="footer__link">locations</a></li>
+                            <li><a href="pages/artifacts.html" class="footer__link">artifacts</a></li>
+                            <li><a href="pages/locations.html" class="footer__link">events</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+<script src="js/main.js"></script>
+</html>

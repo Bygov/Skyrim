@@ -1,0 +1,58 @@
+[
+  {
+    "id": "dovahkiin",
+    "title": "DOVAHKIIN",
+    "text": "Dovahkiin is a legendary hero in the Elder Scrolls universe, a mortal blessed with the divine soul and blood of a dragon by Akatosh. Destined to save Tamriel from the dragon god Alduin, they possess the unique power to absorb dragon souls and unleash devastating magical force using the Thu'um.",
+    "img": "image/hero/dova hero.webp",
+    "btnColor": "#425687"
+  },
+  {
+    "id": "alduin",
+    "title": "ALDUIN",
+    "text": "Alduin, known as the World-Eater, is a legendary dragon god of destruction and the primary antagonist in The Elder Scrolls V: Skyrim. As the eldest son of Akatosh, he was destined to swallow Nirn whole to allow a new world to be born, but his ruthless ambition to rule over humanity led to his ultimate downfall at the hands of the Dovahkiin.",
+    "img": "image/hero/Alduin hero.webp",
+    "btnColor": "#6598CF"
+  },
+  {
+    "id": "paarthurnax",
+    "title": "PAARTHURNAX",
+    "text": "Paarthurnax is an ancient dragon and the leader of the Greybeards, residing at the desolate summit of the Throat of the World. Once the tyrannical right-hand dragon of Alduin, he overcame his inherent evil nature through intense meditation and discipline. Today, he acts as a wise mentor to the Dovahkiin, teaching them the sacred philosophy of the Way of the Voice to save Nirn.",
+    "img": "image/hero/parturnax hero.webp",
+    "btnColor": "#86B4FF"
+  },
+  {
+    "id": "miraak",
+    "title": "MIRAAK",
+    "text": "Miraak was a powerful Dragon Priest who became the first Dragonborn in history during the Merethic Era. After betraying his dragon masters and discovering secrets of forbidden black magic within Apocrypha, he sought to break free from his master, the Daedric Prince Hermaeus Mora, and reclaim rule over Solstheim, leading to a legendary duel against the last Dovahkiin.",
+    "img": "image/hero/Miraak hero.webp",
+    "btnColor": "#7E9B75"
+  },
+  {
+    "id": "arngeir",
+    "title": "ARNGEIR",
+    "text": "Arngeir is an elder monk and the primary mouthpiece for the Greybeards, stationed at the isolated monastery of High Hrothgar. Unlike his fellow masters whose voices are too powerful for normal speech, Arngeir can speak freely without causing destruction. He acts as the main guide and teacher to the Dovahkiin, helping them understand the peaceful philosophy of the Way of the Voice.",
+    "img": "image/hero/arngeir hero.webp",
+    "btnColor": "#618EA2"
+  },
+  {
+    "id": "delphine",
+    "title": "DELPHINE",
+    "text": "Delphine is one of the last remaining members of the Blades, an ancient order of dragon hunters and bodyguards to the Dragonborn emperors. Operating in secret as an innkeeper in Riverwood to escape the Thalmor, she works tirelessly to uncover the mystery behind the dragons' revival and guide the Dovahkiin toward their destiny in saving Tamriel.",
+    "img": "image/hero/delphine hero.webp",
+    "btnColor": "#CF8171"
+  },
+  {
+    "id": "tullius",
+    "title": "TULLIUS",
+    "text": "General Tullius is a seasoned Imperial military commander appointed by Emperor Titus Mede II to lead the Empire's forces during the Skyrim Civil War. A brilliant tactician who views local traditions as secondary to order, Tullius works relentlessly to crush Ulfric Stormcloak's rebellion in order to preserve a united Empire against the growing threat of the Thalmor.",
+    "img": "image/hero/tullius hero.webp",
+    "btnColor": "#AC2B2B"
+  },
+  {
+    "id": "ulfric",
+    "title": "ULFRIC",
+    "text": "Ulfric Stormcloak is the Jarl of Windhelm and the fiercely charismatic leader of the Stormcloak Rebellion. Fueled by the ban on Talos worship and a desire for Nord independence, Ulfric sparked the Skyrim Civil War by slaying High King Torygg in a duel of the Voice, seeking to liberate his homeland from Imperial rule and Thalmor influence.",
+    "img": "image/hero/ulfric hero.webp",
+    "btnColor": "#2B5AAC"
+  }
+]
