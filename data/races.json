@@ -1,0 +1,27 @@
+[
+  {
+    "category": "HUMAN RACES",
+    "items": [
+      { "name": "NORD", "img": "../image/races/nord.webp" },
+      { "name": "IMPERIAL", "img": "../image/races/imperial.webp" },
+      { "name": "BRETON", "img": "../image/races/breton.webp" },
+      { "name": "REDGUARD", "img": "../image/races/redguard.webp" }
+    ]
+  },
+  {
+    "category": "ELVEN RACES",
+    "items": [
+      { "name": "ALTMER", "img": "../image/races/altmer.webp" },
+      { "name": "BOSMER", "img": "../image/races/bosmer.webp" },
+      { "name": "DUNMER", "img": "../image/races/dunmer.webp" },
+      { "name": "ORSIMER", "img": "../image/races/orsimer.webp" }
+    ]
+  },
+  {
+    "category": "BEAST RACES",
+    "items": [
+      { "name": "ARGONIAN", "img": "../image/races/argonian.webp" },
+      { "name": "KHAJIIT", "img": "../image/races/khajiit.webp" }
+    ]
+  }
+]
